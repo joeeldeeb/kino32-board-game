@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KinoQuest 32 — Kinesiology 2 Board Game (Ch. 2, pp. 16–20)</title>
+  <style id="offline-tailwind">
+    *, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e5e7eb; }
+    html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    body { margin: 0; line-height: inherit; }
+    h1, h2, h3, p, ul { margin: 0; padding: 0; }
+    ul { list-style: none; }
+    button, input { font-family: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; color: inherit; margin: 0; padding: 0; }
+    button { background-color: transparent; background-image: none; cursor: pointer; }
+    button:disabled { cursor: default; }
+    svg { display: block; vertical-align: middle; }
+
+    .block { display: block; }
+    .flex { display: flex; }
+    .inline-flex { display: inline-flex; }
+    .grid { display: grid; }
+    .hidden { display: none; }
+    .flex-1 { flex: 1 1 0%; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .shrink-0 { flex-shrink: 0; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .justify-end { justify-content: flex-end; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+    .sticky { position: sticky; }
+    .fixed { position: fixed; }
+    .relative { position: relative; }
+    .absolute { position: absolute; }
+    .inset-0 { inset: 0px; }
+    .top-0 { top: 0px; }
+    .bottom-5 { bottom: 1.25rem; }
+    .left-1\/2 { left: 50%; }
+    .-translate-x-1\/2 { transform: translateX(-50%); }
+    .z-10 { z-index: 10; }
+    .z-30 { z-index: 30; }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
+
+    .min-w-0 { min-width: 0px; }
+    .w-full { width: 100%; }
+    .w-2\.5 { width: 0.625rem; }
+    .w-7 { width: 1.75rem; }
+    .w-8 { width: 2rem; }
+    .w-9 { width: 2.25rem; }
+    .w-10 { width: 2.5rem; }
+    .w-14 { width: 3.5rem; }
+    .w-56 { width: 14rem; }
+    .h-2\.5 { height: 0.625rem; }
+    .h-7 { height: 1.75rem; }
+    .h-8 { height: 2rem; }
+    .h-9 { height: 2.25rem; }
+    .h-10 { height: 2.5rem; }
+    .h-14 { height: 3.5rem; }
+    .h-16 { height: 4rem; }
+    .h-32 { height: 8rem; }
+    .max-w-md { max-width: 28rem; }
+    .max-w-lg { max-width: 32rem; }
+    .max-w-2xl { max-width: 42rem; }
+    .max-w-4xl { max-width: 56rem; }
+    .max-w-5xl { max-width: 64rem; }
+    .max-w-7xl { max-width: 80rem; }
+    .aspect-\[4\/3\] { aspect-ratio: 4 / 3; }
+
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .my-auto { margin-top: auto; margin-bottom: auto; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-1\.5 { margin-top: 0.375rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-5 { margin-top: 1.25rem; }
+    .mt-6 { margin-top: 1.5rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-1\.5 { margin-bottom: 0.375rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-3 { margin-bottom: 0.75rem; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-5 { margin-bottom: 1.25rem; }
+
+    .p-2 { padding: 0.5rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .p-6 { padding: 1.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-3\.5 { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pb-6 { padding-bottom: 1.5rem; }
+    .pl-5 { padding-left: 1.25rem; }
+
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .gap-5 { gap: 1.25rem; }
+    .gap-6 { gap: 1.5rem; }
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.625rem; }
+    .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+    .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+    .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .rounded-3xl { border-radius: 1.5rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    .border { border-width: 1px; }
+    .border-2 { border-width: 2px; }
+    .border-b { border-bottom-width: 1px; }
+    .border-transparent { border-color: transparent; }
+    .border-white { border-color: #ffffff; }
+    .border-slate-600 { border-color: #475569; }
+    .border-slate-700 { border-color: #334155; }
+    .border-slate-700\/80 { border-color: rgba(51, 65, 85, 0.8); }
+    .border-slate-800 { border-color: #1e293b; }
+    .border-slate-800\/80 { border-color: rgba(30, 41, 59, 0.8); }
+    .border-slate-800\/90 { border-color: rgba(30, 41, 59, 0.9); }
+    .border-teal-400 { border-color: #2dd4bf; }
+    .border-teal-400\/30 { border-color: rgba(45, 212, 191, 0.3); }
+    .border-teal-400\/50 { border-color: rgba(45, 212, 191, 0.5); }
+    .border-teal-400\/70 { border-color: rgba(45, 212, 191, 0.7); }
+    .border-teal-500\/40 { border-color: rgba(20, 184, 166, 0.4); }
+    .border-amber-400\/30 { border-color: rgba(251, 191, 36, 0.3); }
+    .border-amber-400\/40 { border-color: rgba(251, 191, 36, 0.4); }
+    .border-amber-400\/50 { border-color: rgba(251, 191, 36, 0.5); }
+    .border-emerald-400 { border-color: #34d399; }
+    .border-emerald-400\/40 { border-color: rgba(52, 211, 153, 0.4); }
+    .border-rose-400 { border-color: #fb7185; }
+    .border-rose-400\/40 { border-color: rgba(251, 113, 133, 0.4); }
+    .border-rose-500 { border-color: #f43f5e; }
+    .border-rose-500\/40 { border-color: rgba(244, 63, 94, 0.4); }
+
+    .bg-transparent { background-color: transparent; }
+    .bg-slate-800 { background-color: #1e293b; }
+    .bg-slate-800\/80 { background-color: rgba(30, 41, 59, 0.8); }
+    .bg-slate-800\/90 { background-color: rgba(30, 41, 59, 0.9); }
+    .bg-slate-900 { background-color: #0f172a; }
+    .bg-slate-900\/60 { background-color: rgba(15, 23, 42, 0.6); }
+    .bg-slate-900\/70 { background-color: rgba(15, 23, 42, 0.7); }
+    .bg-slate-900\/80 { background-color: rgba(15, 23, 42, 0.8); }
+    .bg-slate-900\/90 { background-color: rgba(15, 23, 42, 0.9); }
+    .bg-slate-950\/60 { background-color: rgba(2, 6, 23, 0.6); }
+    .bg-slate-950\/80 { background-color: rgba(2, 6, 23, 0.8); }
+    .bg-slate-950\/85 { background-color: rgba(2, 6, 23, 0.85); }
+    .bg-slate-950\/90 { background-color: rgba(2, 6, 23, 0.9); }
+    .bg-teal-400 { background-color: #2dd4bf; }
+    .bg-teal-500 { background-color: #14b8a6; }
+    .bg-teal-500\/15 { background-color: rgba(20, 184, 166, 0.15); }
+    .bg-teal-500\/20 { background-color: rgba(20, 184, 166, 0.2); }
+    .bg-sky-400 { background-color: #38bdf8; }
+    .bg-indigo-400 { background-color: #818cf8; }
+    .bg-emerald-400 { background-color: #34d399; }
+    .bg-emerald-500\/15 { background-color: rgba(16, 185, 129, 0.15); }
+    .bg-emerald-500\/20 { background-color: rgba(16, 185, 129, 0.2); }
+    .bg-amber-400 { background-color: #fbbf24; }
+    .bg-amber-400\/15 { background-color: rgba(251, 191, 36, 0.15); }
+    .bg-amber-500\/15 { background-color: rgba(245, 158, 11, 0.15); }
+    .bg-amber-500\/20 { background-color: rgba(245, 158, 11, 0.2); }
+    .bg-fuchsia-400 { background-color: #e879f9; }
+    .bg-rose-500\/15 { background-color: rgba(244, 63, 94, 0.15); }
+    .bg-rose-500\/20 { background-color: rgba(244, 63, 94, 0.2); }
+
+    .bg-gradient-to-br { background-image: linear-gradient(to bottom right, var(--tw-gradient-from), var(--tw-gradient-to)); }
+    .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to)), var(--tw-gradient-to)); }
+    .from-teal-400 { --tw-gradient-from: #2dd4bf; }
+    .from-white { --tw-gradient-from: #ffffff; }
+    .via-cyan-400 { --tw-gradient-via: #22d3ee; }
+    .to-cyan-400 { --tw-gradient-to: #22d3ee; }
+    .to-cyan-600 { --tw-gradient-to: #0891b2; }
+    .to-sky-400 { --tw-gradient-to: #38bdf8; }
+    .to-slate-200 { --tw-gradient-to: #e2e8f0; }
+
+    .text-\[10px\] { font-size: 10px; line-height: 1.3; }
+    .text-\[11px\] { font-size: 11px; line-height: 1.35; }
+    .text-xs { font-size: 0.75rem; line-height: 1rem; }
+    .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
+    .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+    .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+    .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+    .text-6xl { font-size: 3.75rem; line-height: 1; }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-extrabold { font-weight: 800; }
+    .font-black { font-weight: 900; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .uppercase { text-transform: uppercase; }
+    .tracking-tight { letter-spacing: -0.025em; }
+    .tracking-wider { letter-spacing: 0.05em; }
+    .leading-tight { line-height: 1.25; }
+    .leading-snug { line-height: 1.375; }
+    .leading-relaxed { line-height: 1.625; }
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .text-right { text-align: right; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .list-disc { list-style-type: disc; }
+
+    .text-white { color: #ffffff; }
+    .text-slate-100 { color: #f1f5f9; }
+    .text-slate-200 { color: #e2e8f0; }
+    .text-slate-300 { color: #cbd5e1; }
+    .text-slate-400 { color: #94a3b8; }
+    .text-slate-950 { color: #020617; }
+    .text-teal-200 { color: #99f6e4; }
+    .text-teal-300 { color: #5eead4; }
+    .text-teal-400 { color: #2dd4bf; }
+    .text-cyan-300 { color: #67e8f9; }
+    .text-amber-300 { color: #fcd34d; }
+    .text-emerald-100 { color: #d1fae5; }
+    .text-emerald-300 { color: #6ee7b7; }
+    .text-fuchsia-300 { color: #f0abfc; }
+    .text-rose-100 { color: #ffe4e6; }
+    .text-rose-300 { color: #fda4af; }
+    .text-rose-400 { color: #fb7185; }
+
+    .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .select-none { user-select: none; }
+    .pointer-events-none { pointer-events: none; }
+    .overflow-hidden { overflow: hidden; }
+    .overflow-y-auto { overflow-y: auto; }
+    .opacity-0 { opacity: 0; }
+    .opacity-40 { opacity: 0.4; }
+    .scale-105 { transform: scale(1.05); }
+    .backdrop-blur-sm { backdrop-filter: blur(4px); }
+    .backdrop-blur-md { backdrop-filter: blur(12px); }
+    .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.25), 0 4px 6px -4px rgba(0,0,0,0.2); }
+    .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3), 0 8px 10px -6px rgba(0,0,0,0.2); }
+    .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0,0,0,0.45); }
+    .shadow-teal-500\/20 { box-shadow: 0 10px 18px -4px rgba(20, 184, 166, 0.25); }
+    .shadow-teal-500\/25 { box-shadow: 0 10px 20px -4px rgba(20, 184, 166, 0.3); }
+    .shadow-cyan-500\/25 { box-shadow: 0 12px 24px -4px rgba(6, 182, 212, 0.3); }
+
+    .transition { transition-property: color, background-color, border-color, opacity, transform, filter, box-shadow; transition-duration: 150ms; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+    .transition-opacity { transition-property: opacity; transition-duration: 150ms; }
+    .duration-300 { transition-duration: 300ms; }
+
+    .hover\:bg-slate-700:hover { background-color: #334155; }
+    .hover\:bg-slate-800:hover { background-color: #1e293b; }
+    .hover\:bg-teal-300:hover { background-color: #5eead4; }
+    .hover\:bg-teal-400:hover { background-color: #2dd4bf; }
+    .hover\:bg-rose-500\/20:hover { background-color: rgba(244, 63, 94, 0.2); }
+    .hover\:bg-rose-500\/25:hover { background-color: rgba(244, 63, 94, 0.25); }
+    .hover\:border-slate-500:hover { border-color: #64748b; }
+    .hover\:border-teal-400:hover { border-color: #2dd4bf; }
+    .hover\:text-rose-300:hover { color: #fda4af; }
+    .hover\:brightness-110:hover { filter: brightness(1.1); }
+    .active\:scale-95:active { transform: scale(0.95); }
+    .active\:scale-\[0\.99\]:active { transform: scale(0.99); }
+    .focus\:border-teal-400:focus { border-color: #2dd4bf; }
+    .focus\:outline-none:focus { outline: 2px solid transparent; outline-offset: 2px; }
+    .disabled\:opacity-40:disabled { opacity: 0.4; }
+    .disabled\:cursor-not-allowed:disabled { cursor: not-allowed; }
+    .selection\:bg-teal-500\/30 ::selection { background-color: rgba(20, 184, 166, 0.3); }
+
+    @media (min-width: 640px) {
+      .sm\:inline { display: inline; }
+      .sm\:flex-row { flex-direction: row; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:w-auto { width: auto; }
+      .sm\:aspect-\[16\/10\] { aspect-ratio: 16 / 10; }
+      .sm\:gap-2 { gap: 0.5rem; }
+      .sm\:p-4 { padding: 1rem; }
+      .sm\:p-6 { padding: 1.5rem; }
+      .sm\:p-7 { padding: 1.75rem; }
+      .sm\:p-8 { padding: 2rem; }
+      .sm\:p-10 { padding: 2.5rem; }
+      .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .sm\:py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+      .sm\:text-xs { font-size: 0.75rem; line-height: 1rem; }
+      .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+      .sm\:text-base { font-size: 1rem; line-height: 1.5rem; }
+      .sm\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .sm\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+      .sm\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+    }
+    @media (min-width: 768px) {
+      .md\:flex { display: flex; }
+      .md\:flex-row { flex-direction: row; }
+      .md\:items-center { align-items: center; }
+      .md\:items-end { align-items: flex-end; }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .lg\:col-span-4 { grid-column: span 4 / span 4; }
+      .lg\:col-span-5 { grid-column: span 5 / span 5; }
+      .lg\:col-span-7 { grid-column: span 7 / span 7; }
+      .lg\:col-span-8 { grid-column: span 8 / span 8; }
+    }
+  </style>
+  <style>
+    :root {
+      --bg-surface: #0b1320;
+      --card-surface: #111c2e;
+      --border-subtle: rgba(148, 163, 184, 0.18);
+    }
+    body {
+      font-family: 'Inter', 'Cairo', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top left, #0f2438 0%, #0b1320 55%, #070c16 100%);
+      color: #f1f5f9;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .glass-panel {
+      background: rgba(17, 28, 46, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+    }
+    .dice-rolling {
+      animation: diceShake 0.45s cubic-bezier(.36,.07,.19,.97) both infinite;
+    }
+    @keyframes diceShake {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      25% { transform: rotate(-14deg) scale(1.08); }
+      50% { transform: rotate(14deg) scale(1.12); }
+      75% { transform: rotate(-8deg) scale(1.06); }
+    }
+    .pulse-ring {
+      animation: pulseRing 1.8s infinite;
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.55); }
+      70% { box-shadow: 0 0 0 12px rgba(45, 212, 191, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+    }
+    .option-btn {
+      transition: transform 0.14s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-teal-500/30">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-400 to-cyan-600 flex items-center justify-center shadow-lg shadow-teal-500/20 shrink-0 text-slate-950 font-extrabold text-lg">
+          K32
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-white truncate">
+            KinoQuest 32 <span class="text-teal-400 font-semibold hidden sm:inline">• Joint Movements Board Game</span>
+          </h1>
+          <p class="text-[11px] sm:text-xs text-slate-400 truncate">
+            Kinesiology 2 • Group 32 (Kino 32) • Ch. 2 (pp. 16–20)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button id="btnInfo" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition flex items-center gap-1.5">
+          <span>ℹ️</span><span class="hidden sm:inline" data-i18n="infoBtn">Activity Info</span>
+        </button>
+        <button id="btnLang" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-teal-300 transition">
+          عربي
+        </button>
+        <button id="btnMute" type="button" class="w-9 h-9 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-700 flex items-center justify-center text-sm transition" title="Toggle Sound">
+          🔊
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+    <div id="toastMsg" class="px-4 py-2.5 rounded-xl bg-slate-900 border border-teal-400/50 text-teal-200 text-sm font-semibold shadow-2xl"></div>
+  </div>
+
+  <!-- ==================== VIEW 1: LOBBY / TEAM SETUP ==================== -->
+  <main id="viewLobby" class="max-w-5xl mx-auto px-4 py-6 sm:py-10">
+    <div class="glass-panel rounded-3xl p-5 sm:p-8 shadow-2xl">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-teal-300 text-xs font-bold mb-3">
+            <span>🎓</span>
+            <span data-i18n="courseBadge">KINESIOLOGY 2 • GROUP 32 (KINO 32) • CH. 2: PAGES 16–20</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" data-i18n="heroTitle">
+            Master Joint Movements &amp; Win the Board!
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-1.5 max-w-2xl" data-i18n="heroSub">
+            Create competing teams, set the game duration, roll the dice, and answer interactive questions strictly from Chapter II (Pages 16–20) to earn points and claim victory.
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-col items-start md:items-end gap-1.5 bg-slate-900/80 border border-slate-800 rounded-2xl px-4 py-3">
+          <span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold" data-i18n="aiToolLabel">Free AI Tool Used</span>
+          <span class="text-sm font-bold text-cyan-300">✨ Google Gemini</span>
+          <span class="text-[11px] text-slate-400">35 Grounded Questions (pp. 16–20)</span>
+        </div>
+      </div>
+
+      <!-- Setup Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6">
+        <!-- Left: Teams Management -->
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-white" data-i18n="teamsHeading">Competing Teams (2–4)</h3>
+              <p class="text-xs text-slate-400" data-i18n="teamsHint">Customize names or click Create Team to add more squads.</p>
+            </div>
+            <button id="btnCreateTeam" type="button" class="px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 active:scale-95 text-slate-950 font-extrabold text-sm shadow-lg shadow-teal-500/25 transition flex items-center gap-1.5">
+              <span>＋</span>
+              <span data-i18n="createTeamBtn">Create Team</span>
+            </button>
+          </div>
+
+          <div id="teamListContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- Dynamically rendered team cards -->
+          </div>
+        </div>
+
+        <!-- Right: Duration & Game Rules -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-5 bg-slate-900/60 border border-slate-800/90 rounded-2xl p-5">
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-bold text-white mb-1" data-i18n="durationLabel">
+                ⏱️ Game Duration to Finish
+              </label>
+              <p class="text-xs text-slate-400 mb-3" data-i18n="durationSub">
+                Match ends when a team reaches Tile 24 or when the countdown hits 00:00.
+              </p>
+              <div class="grid grid-cols-4 gap-2" id="durationButtons">
+                <button type="button" data-mins="3" class="dur-btn py-2 rounded-xl border border-slate-700 bg-slate-800/80 text-xs font-bold text-slate-300 hover:border-teal-400 transition">3 min</button>
+                <button type="button" data-mins="5" class="dur-btn py-2 rounded-xl border border-slate-700 bg-slate-800/80 text-xs font-bold text-slate-300 hover:border-teal-400 transition">5 min</button>
+                <button type="button" data-mins="10" class="dur-btn py-2 rounded-xl border-2 border-teal-400 bg-teal-500/20 text-xs font-extrabold text-teal-200 transition">10 min</button>
+                <button type="button" data-mins="15" class="dur-btn py-2 rounded-xl border border-slate-700 bg-slate-800/80 text-xs font-bold text-slate-300 hover:border-teal-400 transition">15 min</button>
+              </div>
+            </div>
+
+            <div class="rounded-xl bg-slate-950/60 border border-slate-800 p-3.5 space-y-2 text-xs text-slate-300">
+              <div class="font-bold text-teal-300 text-xs uppercase tracking-wider" data-i18n="zonesTitle">Board Zones (Ch. 2, pp. 16–20)</div>
+              <div class="grid grid-cols-2 gap-1.5">
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-teal-400"></span>Ankle &amp; Foot (p.16)</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>Radioulnar (p.16)</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-indigo-400"></span>Shoulder (pp.16–17)</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Spine (p.17)</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Wrist &amp; Hand (p.18)</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-fuchsia-400"></span>Diagrams (pp.19–20)</span>
+              </div>
+            </div>
+          </div>
+
+          <button id="btnStartGame" type="button" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-cyan-400 to-sky-400 hover:brightness-110 active:scale-[0.99] text-slate-950 font-extrabold text-base shadow-xl shadow-cyan-500/25 transition flex items-center justify-center gap-2">
+            <span>🎲</span>
+            <span data-i18n="startGameBtn">Start Board Game</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== VIEW 2: ACTIVE BOARD GAME ==================== -->
+  <section id="viewGame" class="hidden max-w-7xl mx-auto px-3 sm:px-6 py-4 space-y-4">
+    <!-- Game HUD Bar -->
+    <div class="glass-panel rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div id="turnBadge" class="flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700">
+          <span id="turnIcon" class="text-lg">🦴</span>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold" data-i18n="currentTurnLabel">Current Turn</div>
+            <div id="turnTeamName" class="text-sm font-extrabold text-white leading-tight">Team Flexors</div>
+          </div>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-xs text-slate-400 bg-slate-900/70 px-3 py-2 rounded-xl border border-slate-800">
+          <span data-i18n="qAnsweredLabel">Questions:</span>
+          <span id="hudQCount" class="font-bold text-white">0</span>
+        </div>
+      </div>
+
+      <!-- Countdown Timer -->
+      <div class="flex items-center gap-2">
+        <div id="timerBox" class="flex items-center gap-2 px-4 py-1.5 rounded-xl bg-slate-900 border border-teal-500/40">
+          <span class="text-base">⏱️</span>
+          <span id="timerDisplay" class="font-mono text-lg sm:text-xl font-extrabold text-teal-300 tracking-wider">10:00</span>
+        </div>
+        <button id="btnPause" type="button" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-200 transition">
+          ⏸ <span class="hidden sm:inline" data-i18n="pauseBtn">Pause</span>
+        </button>
+        <button id="btnEndEarly" type="button" class="px-3 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/40 text-xs font-bold text-rose-300 transition">
+          🏁 <span class="hidden sm:inline" data-i18n="finishBtn">Finish</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Board + Side Panel -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+      <!-- Board Canvas Column -->
+      <div class="lg:col-span-8 glass-panel rounded-3xl p-3 sm:p-4 flex flex-col gap-3">
+        <div id="boardContainer" class="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-slate-950/90 border border-slate-800">
+          <canvas id="boardCanvas"></canvas>
+          <!-- Pause Overlay -->
+          <div id="pauseOverlay" class="hidden absolute inset-0 bg-slate-950/80 backdrop-blur-sm flex flex-col items-center justify-center gap-3 z-10">
+            <div class="text-4xl">⏸️</div>
+            <div class="text-xl font-extrabold text-white" data-i18n="pausedTitle">Game Paused</div>
+            <button id="btnResumeOverlay" type="button" class="px-6 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-extrabold text-sm transition" data-i18n="resumeBtn">
+              Resume Match
+            </button>
+          </div>
+        </div>
+
+        <!-- Dice & Action Bar -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5">
+          <div class="flex items-center gap-3">
+            <div id="diceFace" class="w-14 h-14 rounded-2xl bg-gradient-to-br from-white to-slate-200 text-slate-950 font-black text-3xl flex items-center justify-center shadow-lg border-2 border-teal-400 select-none">
+              🎲
+            </div>
+            <div>
+              <div id="actionStatus" class="text-sm font-bold text-white">Ready to roll!</div>
+              <div id="actionHint" class="text-xs text-slate-400">Press Roll Dice or Spacebar to move on the board.</div>
+            </div>
+          </div>
+
+          <button id="btnRollDice" type="button" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 to-cyan-400 hover:brightness-110 active:scale-95 text-slate-950 font-extrabold text-base shadow-lg shadow-teal-500/25 pulse-ring transition flex items-center justify-center gap-2 disabled:opacity-40 disabled:cursor-not-allowed">
+            <span>🎲</span>
+            <span data-i18n="rollDiceBtn">Roll Dice</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Sidebar: Leaderboard & Quick Legend -->
+      <div class="lg:col-span-4 space-y-4">
+        <div class="glass-panel rounded-3xl p-4">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-extrabold uppercase tracking-wider text-teal-300" data-i18n="leaderboardTitle">🏆 Team Standings</h3>
+            <button id="btnAddMidGameTeam" type="button" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-teal-300 border border-slate-700 transition">
+              ＋ <span data-i18n="createTeamBtn">Create Team</span>
+            </button>
+          </div>
+          <div id="leaderboardList" class="space-y-2.5">
+            <!-- Dynamically rendered -->
+          </div>
+        </div>
+
+        <!-- Tile Legend -->
+        <div class="glass-panel rounded-3xl p-4 text-xs space-y-2.5">
+          <div class="font-extrabold uppercase tracking-wider text-slate-300" data-i18n="specialTilesTitle">⚡ Tile Bonuses</div>
+          <div class="grid grid-cols-2 gap-2 text-slate-300">
+            <div class="bg-slate-900/70 rounded-xl p-2 border border-slate-800">
+              <span class="font-bold text-amber-300">2× Bonus</span><br/>
+              <span class="text-[11px] text-slate-400">+200 pts on correct</span>
+            </div>
+            <div class="bg-slate-900/70 rounded-xl p-2 border border-slate-800">
+              <span class="font-bold text-teal-300">⚡ Boost</span><br/>
+              <span class="text-[11px] text-slate-400">+2 spaces on correct</span>
+            </div>
+            <div class="bg-slate-900/70 rounded-xl p-2 border border-slate-800">
+              <span class="font-bold text-fuchsia-300">🖼️ Diagram</span><br/>
+              <span class="text-[11px] text-slate-400">Pages 19–20 visual</span>
+            </div>
+            <div class="bg-slate-900/70 rounded-xl p-2 border border-slate-800">
+              <span class="font-bold text-emerald-300">🔥 Streak</span><br/>
+              <span class="text-[11px] text-slate-400">+25 pts per streak</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: VICTORY PODIUM ==================== -->
+  <section id="viewVictory" class="hidden max-w-4xl mx-auto px-4 py-8">
+    <div class="glass-panel rounded-3xl p-6 sm:p-10 text-center shadow-2xl space-y-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-wider">
+        🏆 <span id="victoryReason">Match Complete!</span>
+      </div>
+      <div>
+        <div id="winnerEmoji" class="text-6xl mb-2">🥇</div>
+        <h2 id="winnerTitle" class="text-3xl sm:text-4xl font-black text-white">Team Flexors Wins!</h2>
+        <p id="winnerSubtitle" class="text-slate-300 text-sm sm:text-base mt-1">Kinesiology 2 • Group 32 • Chapter II (pp. 16–20)</p>
+      </div>
+
+      <div id="finalStandings" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left max-w-2xl mx-auto">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+        <button id="btnPlayAgain" type="button" class="px-7 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 to-cyan-400 hover:brightness-110 text-slate-950 font-extrabold text-sm shadow-lg transition">
+          🔄 <span data-i18n="playAgainBtn">Play Again</span>
+        </button>
+        <button id="btnBackLobby" type="button" class="px-6 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+          👥 <span data-i18n="editTeamsBtn">Edit Teams &amp; Duration</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODAL: INTERACTIVE QUESTION ==================== -->
+  <div id="questionModal" class="hidden fixed inset-0 z-40 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="glass-panel w-full max-w-2xl rounded-3xl p-5 sm:p-7 shadow-2xl border border-slate-700/80 my-auto">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div class="flex items-center gap-2">
+          <span id="qCategoryBadge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-teal-500/20 text-teal-300 border border-teal-400/30">
+            Ankle &amp; Foot
+          </span>
+          <span id="qPageRef" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-800 text-slate-300">
+            Ch. 2, p. 16
+          </span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="qPointsBadge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-amber-500/20 text-amber-300 border border-amber-400/30">
+            +100 pts
+          </span>
+          <span id="qTeamPill" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-800 text-white">
+            🦴 Team Flexors
+          </span>
+        </div>
+      </div>
+
+      <!-- Optional Visual Diagram (Pages 19–20) -->
+      <div id="qDiagramBox" class="hidden mb-4 rounded-2xl bg-slate-900/90 border border-slate-800 p-4 flex items-center justify-center">
+        <!-- SVG injected here -->
+      </div>
+
+      <h3 id="qText" class="text-lg sm:text-xl font-bold text-white leading-snug mb-5">
+        Question text goes here
+      </h3>
+
+      <div id="qOptions" class="grid grid-cols-1 gap-2.5">
+        <!-- Options injected here -->
+      </div>
+
+      <!-- Feedback Area -->
+      <div id="qFeedback" class="hidden mt-5 rounded-2xl p-4 border">
+        <div id="qFeedbackTitle" class="font-extrabold text-sm mb-1"></div>
+        <p id="qFeedbackDesc" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+        <div class="mt-4 flex justify-end">
+          <button id="btnNextTurn" type="button" class="px-6 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-extrabold text-sm transition">
+            Continue →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CREATE TEAM ==================== -->
+  <div id="createTeamModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-panel w-full max-w-md rounded-3xl p-6 shadow-2xl border border-slate-700">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-extrabold text-white" data-i18n="createTeamModalTitle">Create New Team</h3>
+        <button id="btnCloseCreateTeam" type="button" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">✕</button>
+      </div>
+      <form id="createTeamForm" class="space-y-4">
+        <div>
+          <label for="newTeamName" class="block text-xs font-bold text-slate-300 mb-1.5" data-i18n="teamNameLabel">Team Name</label>
+          <input id="newTeamName" type="text" maxlength="24" required placeholder="e.g., Team Supinators" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5" data-i18n="teamIconLabel">Choose Icon</label>
+          <div id="iconPicker" class="grid grid-cols-6 gap-2">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5" data-i18n="teamColorLabel">Choose Token Color</label>
+          <div id="colorPicker" class="grid grid-cols-6 gap-2">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="btnCancelCreateTeam" type="button" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 text-xs font-extrabold">Add Team</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ACTIVITY INFO ==================== -->
+  <div id="infoModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-panel w-full max-w-lg rounded-3xl p-6 shadow-2xl border border-slate-700 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-white">📋 Activity Aim &amp; Concept</h3>
+        <button id="btnCloseInfo" type="button" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">✕</button>
+      </div>
+      <div class="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+        <p><strong class="text-teal-300">Course:</strong> Kinesiology 2 — Competitive Extracurricular Activity (<em>Make Education Fun with AI Integration</em>).</p>
+        <p><strong class="text-teal-300">Group Assignment:</strong> Group 32 (<strong>Kino 32</strong>) • Task: <strong>Board Game</strong> • Content: <strong>Chapter II (Joint Classification), Pages 16–20</strong>.</p>
+        <p><strong class="text-teal-300">Free AI Tool Used:</strong> Google Gemini.</p>
+        <p><strong class="text-teal-300">Required Features Included:</strong></p>
+        <ul class="list-disc pl-5 space-y-1 text-slate-300">
+          <li><strong>Interactive Questions to Gain Points to Win:</strong> 35 questions strictly derived from Chapter II, pp. 16–20 (including visual movement diagrams from pp. 19–20).</li>
+          <li><strong>Create Team Button:</strong> Add up to 4 competing teams with custom names, icons, and colored board tokens.</li>
+          <li><strong>Duration to Be Finished:</strong> Configurable countdown timer (3, 5, 10, or 15 minutes) with pause/resume and automatic podium finish.</li>
+        </ul>
+      </div>
+      <div class="flex justify-end">
+        <button id="btnOkInfo" type="button" class="px-5 py-2 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-extrabold text-xs">Got it!</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== OFFLINE CONFETTI ENGINE ====================
+    function confetti(opts = {}) {
+      const count = opts.particleCount || 85;
+      const c = document.createElement('canvas');
+      c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;';
+      document.body.appendChild(c);
+      const dpr = window.devicePixelRatio || 1;
+      const W = window.innerWidth, H = window.innerHeight;
+      c.width = W * dpr; c.height = H * dpr;
+      const g = c.getContext('2d');
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const colors = ['#2dd4bf', '#38bdf8', '#fbbf24', '#f472b6', '#a78bfa', '#34d399'];
+      const oy = (opts.origin && opts.origin.y ? opts.origin.y : 0.6) * H;
+      const parts = Array.from({ length: count }, () => {
+        const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.4;
+        const speed = 5 + Math.random() * 9;
+        return {
+          x: W / 2, y: oy,
+          vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed - 2,
+          w: 6 + Math.random() * 5, h: 4 + Math.random() * 4,
+          rot: Math.random() * Math.PI * 2, vr: (Math.random() - 0.5) * 0.25,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 1
+        };
+      });
+      function frame() {
+        g.clearRect(0, 0, W, H);
+        let alive = false;
+        parts.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.vy += 0.26; p.vx *= 0.99; p.rot += p.vr; p.life -= 0.012;
+          if (p.life > 0 && p.y < H + 30) {
+            alive = true;
+            g.save();
+            g.globalAlpha = Math.max(0, p.life);
+            g.translate(p.x, p.y);
+            g.rotate(p.rot);
+            g.fillStyle = p.color;
+            g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+            g.restore();
+          }
+        });
+        if (alive) requestAnimationFrame(frame);
+        else c.remove();
+      }
+      requestAnimationFrame(frame);
+    }
+
+    // ==================== AUDIO ENGINE (Web Audio API) ====================
+    const SoundFX = (() => {
+      let ctx = null;
+      let muted = false;
+      function ensure() {
+        if (muted) return null;
+        if (!ctx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) ctx = new AC();
+        }
+        if (ctx && ctx.state === 'suspended') ctx.resume();
+        return ctx;
+      }
+      function tone(freq, dur, type = 'sine', vol = 0.12, delay = 0) {
+        const c = ensure();
+        if (!c) return;
+        const osc = c.createOscillator();
+        const gain = c.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, c.currentTime + delay);
+        gain.gain.setValueAtTime(vol, c.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(0.001, c.currentTime + delay + dur);
+        osc.connect(gain);
+        gain.connect(c.destination);
+        osc.start(c.currentTime + delay);
+        osc.stop(c.currentTime + delay + dur);
+      }
+      return {
+        toggle() { muted = !muted; return muted; },
+        dice() { tone(320, 0.06, 'triangle', 0.1, 0); tone(460, 0.06, 'triangle', 0.1, 0.07); tone(580, 0.08, 'triangle', 0.1, 0.14); },
+        hop() { tone(520, 0.07, 'sine', 0.09, 0); },
+        correct() { tone(523.25, 0.12, 'sine', 0.14, 0); tone(659.25, 0.12, 'sine', 0.14, 0.1); tone(783.99, 0.22, 'sine', 0.16, 0.2); },
+        wrong() { tone(240, 0.16, 'sawtooth', 0.09, 0); tone(185, 0.24, 'sawtooth', 0.09, 0.14); },
+        win() {
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.22, 'triangle', 0.15, i * 0.12));
+        }
+      };
+    })();
+
+    // ==================== BILINGUAL UI DICTIONARY ====================
+    const I18N = {
+      en: {
+        infoBtn: 'Activity Info',
+        courseBadge: 'KINESIOLOGY 2 • GROUP 32 (KINO 32) • CH. 2: PAGES 16–20',
+        heroTitle: 'Master Joint Movements & Win the Board!',
+        heroSub: 'Create competing teams, set the game duration, roll the dice, and answer interactive questions strictly from Chapter II (Pages 16–20) to earn points and claim victory.',
+        aiToolLabel: 'Free AI Tool Used',
+        teamsHeading: 'Competing Teams (2–4)',
+        teamsHint: 'Customize names or click Create Team to add more squads.',
+        createTeamBtn: 'Create Team',
+        durationLabel: '⏱️ Game Duration to Finish',
+        durationSub: 'Match ends when a team reaches Tile 24 or when the countdown hits 00:00.',
+        zonesTitle: 'Board Zones (Ch. 2, pp. 16–20)',
+        startGameBtn: 'Start Board Game',
+        currentTurnLabel: 'Current Turn',
+        qAnsweredLabel: 'Questions:',
+        pauseBtn: 'Pause',
+        finishBtn: 'Finish',
+        pausedTitle: 'Game Paused',
+        resumeBtn: 'Resume Match',
+        rollDiceBtn: 'Roll Dice',
+        leaderboardTitle: '🏆 Team Standings',
+        specialTilesTitle: '⚡ Tile Bonuses',
+        playAgainBtn: 'Play Again',
+        editTeamsBtn: 'Edit Teams & Duration',
+        createTeamModalTitle: 'Create New Team',
+        teamNameLabel: 'Team Name',
+        teamIconLabel: 'Choose Icon',
+        teamColorLabel: 'Choose Token Color'
+      },
+      ar: {
+        infoBtn: 'تفاصيل النشاط',
+        courseBadge: 'مادة الكينسيولوجي 2 • مجموعة 32 (Kino 32) • الفصل الثاني: ص 16–20',
+        heroTitle: 'أتقن حركات المفاصل واربح لوحة اللعب!',
+        heroSub: 'أنشئ الفرق المتنافسة، حدد مدة اللعبة، ارمِ النرد، وأجب عن الأسئلة التفاعلية المستمدة حصرياً من الفصل الثاني (صفحات 16–20) لجمع النقاط والفوز.',
+        aiToolLabel: 'أداة الذكاء الاصطناعي المجانية',
+        teamsHeading: 'الفرق المتنافسة (2–4 فرق)',
+        teamsHint: 'عدّل أسماء الفرق أو اضغط على إنشاء فريق لإضافة فريق جديد.',
+        createTeamBtn: 'إنشاء فريق',
+        durationLabel: '⏱️ مدة إنهاء اللعبة',
+        durationSub: 'تنتهي المباراة بوصول فريق للخانة 24 أو بانتهاء المؤقت الزمني.',
+        zonesTitle: 'مناطق اللوحة (الفصل الثاني، ص 16–20)',
+        startGameBtn: 'ابدأ اللعبة الآن',
+        currentTurnLabel: 'الدور الحالي',
+        qAnsweredLabel: 'الأسئلة:',
+        pauseBtn: 'إيقاف مؤقت',
+        finishBtn: 'إنهاء',
+        pausedTitle: 'اللعبة متوقفة مؤقتاً',
+        resumeBtn: 'استئناف اللعب',
+        rollDiceBtn: 'ارمِ النرد',
+        leaderboardTitle: '🏆 ترتيب الفرق',
+        specialTilesTitle: '⚡ خانات المكافآت',
+        playAgainBtn: 'العب مجدداً',
+        editTeamsBtn: 'تعديل الفرق والمدة',
+        createTeamModalTitle: 'إنشاء فريق جديد',
+        teamNameLabel: 'اسم الفريق',
+        teamIconLabel: 'اختر الرمز',
+        teamColorLabel: 'اختر لون القطعة'
+      }
+    };
+    let currentLang = 'en';
+
+    // ==================== SVG DIAGRAMS (INSPIRED BY PAGES 19–20) ====================
+    const DIAGRAMS = {
+      wristPalmar: `<svg viewBox="0 0 220 120" class="w-56 h-32">
+        <rect x="20" y="34" width="95" height="22" rx="11" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M112 45 L146 86" stroke="#cbd5e1" stroke-width="18" stroke-linecap="round"/>
+        <circle cx="114" cy="45" r="9" fill="#f59e0b"/>
+        <path d="M158 46 A45 45 0 0 1 130 94" fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="124,96 137,96 131,84" fill="#f43f5e"/>
+        <text x="16" y="22" fill="#94a3b8" font-size="11" font-weight="700">Forearm</text>
+        <text x="155" y="88" fill="#fbbf24" font-size="11" font-weight="700">Volar / Anterior</text>
+      </svg>`,
+      anklePlantar: `<svg viewBox="0 0 220 120" class="w-56 h-32">
+        <rect x="88" y="10" width="22" height="62" rx="10" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M99 72 L152 102" stroke="#cbd5e1" stroke-width="18" stroke-linecap="round"/>
+        <circle cx="99" cy="72" r="9" fill="#2dd4bf"/>
+        <path d="M158 64 A48 48 0 0 1 164 98" fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="164,104 157,92 170,94" fill="#f43f5e"/>
+        <text x="22" y="42" fill="#94a3b8" font-size="11" font-weight="700">Tibia</text>
+        <text x="152" y="55" fill="#2dd4bf" font-size="11" font-weight="700">Toes away</text>
+      </svg>`,
+      wristRadial: `<svg viewBox="0 0 220 120" class="w-56 h-32">
+        <rect x="96" y="64" width="26" height="48" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M109 64 L82 22" stroke="#cbd5e1" stroke-width="22" stroke-linecap="round"/>
+        <line x1="88" y1="44" x2="64" y2="34" stroke="#cbd5e1" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="109" cy="64" r="8" fill="#f59e0b"/>
+        <path d="M112 18 A42 42 0 0 0 72 26" fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="66,28 76,20 79,32" fill="#f43f5e"/>
+        <text x="12" y="56" fill="#fbbf24" font-size="11" font-weight="700">Thumb (Lateral)</text>
+      </svg>`,
+      shoulderProtraction: `<svg viewBox="0 0 220 120" class="w-56 h-32">
+        <circle cx="52" cy="30" r="14" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <rect x="38" y="48" width="28" height="58" rx="10" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="66" y1="62" x2="178" y2="62" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+        <line x1="88" y1="42" x2="162" y2="42" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="170,42 156,35 156,49" fill="#f43f5e"/>
+        <text x="84" y="30" fill="#818cf8" font-size="11" font-weight="700">Forward away from spine</text>
+      </svg>`,
+      footInversion: `<svg viewBox="0 0 220 120" class="w-56 h-32">
+        <rect x="96" y="10" width="24" height="56" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <ellipse cx="108" cy="84" rx="28" ry="15" transform="rotate(-24 108 84)" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+        <path d="M138 98 A40 40 0 0 1 82 96" fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="75,93 88,90 84,102" fill="#f43f5e"/>
+        <text x="14" y="88" fill="#2dd4bf" font-size="11" font-weight="700">Sole inward</text>
+        <text x="142" y="88" fill="#94a3b8" font-size="11" font-weight="700">Outer edge</text>
+      </svg>`
+    };
+
+    // ==================== QUESTION BANK (STRICTLY CH. 2, PAGES 16–20) ====================
+    const QUESTIONS = [
+      // ANKLE & FOOT (p. 16)
+      {
+        id: 1, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Turning the subtalar and transverse tarsal joints of the foot outward or laterally in the frontal plane (soles turned outward) is called:',
+        opts: ['Eversion', 'Inversion', 'Plantar flexion', 'Supination'],
+        ans: 0,
+        exp: 'Eversion turns the subtalar and transverse tarsal joints outward/laterally in the frontal plane so the soles face outward (p. 16).'
+      },
+      {
+        id: 2, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Standing with your weight on the outer edge of the foot (soles turned inward) is an example of:',
+        opts: ['Eversion', 'Inversion', 'Dorsiflexion', 'Pronation'],
+        ans: 1,
+        exp: 'Inversion turns the subtalar and transverse tarsal joints medially into adduction in the frontal plane, such as standing on the outer edge of the foot (p. 16).'
+      },
+      {
+        id: 3, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Which ankle movement results in the top of the foot moving toward the anterior tibia in the sagittal plane?',
+        opts: ['Plantar flexion', 'Inversion', 'Dorsal flexion (dorsiflexion)', 'Eversion'],
+        ans: 2,
+        exp: 'Dorsal flexion (dorsiflexion) is the flexion movement of the ankle moving the top of the foot toward the anterior tibia in the sagittal plane (p. 16).'
+      },
+      {
+        id: 4, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Extension movement of the ankle that moves the foot and/or toes away from the body in the sagittal plane is:',
+        opts: ['Dorsiflexion', 'Eversion', 'Plantar flexion', 'Pronation'],
+        ans: 2,
+        exp: 'Plantar flexion is extension of the ankle in the sagittal plane moving the foot and/or toes away from the body (p. 16).'
+      },
+      {
+        id: 5, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Pronation of the foot and ankle results from a combination of:',
+        opts: [
+          'Ankle dorsiflexion, subtalar eversion, and forefoot abduction (toe-out)',
+          'Ankle plantar flexion, subtalar inversion, and forefoot adduction (toe-in)',
+          'Ankle dorsiflexion, subtalar inversion, and forefoot adduction',
+          'Ankle plantar flexion, subtalar eversion, and forefoot abduction'
+        ],
+        ans: 0,
+        exp: 'Foot/ankle pronation combines ankle dorsiflexion, subtalar eversion, and forefoot abduction (toe-out) (p. 16).'
+      },
+      {
+        id: 6, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Supination of the foot and ankle results from a combination of:',
+        opts: [
+          'Ankle dorsiflexion, subtalar eversion, and forefoot abduction (toe-out)',
+          'Ankle plantar flexion, subtalar inversion, and forefoot adduction (toe-in)',
+          'Ankle plantar flexion, subtalar eversion, and forefoot abduction',
+          'Ankle dorsiflexion, subtalar inversion, and forefoot abduction'
+        ],
+        ans: 1,
+        exp: 'Foot/ankle supination combines ankle plantar flexion, subtalar inversion, and forefoot adduction (toe-in) (p. 16).'
+      },
+      {
+        id: 7, cat: 'ankle', catLabel: 'Ankle & Foot', page: 'Ch. 2, p. 16',
+        q: 'Standing with your weight on the inner edge of the foot is a classic example of:',
+        opts: ['Inversion', 'Plantar flexion', 'Eversion', 'Supination'],
+        ans: 2,
+        exp: 'Standing with weight on the inner edge of the foot is the textbook example of eversion (p. 16).'
+      },
+
+      // RADIOULNAR (p. 16)
+      {
+        id: 8, cat: 'radioulnar', catLabel: 'Radioulnar Joint', page: 'Ch. 2, p. 16',
+        q: 'Internally rotating the radius in the transverse plane so that it lies diagonally across the ulna (palm-down position) is:',
+        opts: ['Supination', 'Pronation', 'Ulnar deviation', 'Radial flexion'],
+        ans: 1,
+        exp: 'Radioulnar pronation internally rotates the radius in the transverse plane diagonally across the ulna, producing the palm-down position (p. 16).'
+      },
+      {
+        id: 9, cat: 'radioulnar', catLabel: 'Radioulnar Joint', page: 'Ch. 2, p. 16',
+        q: 'Externally rotating the radius in the transverse plane so that it lies parallel to the ulna (palm-up position) is:',
+        opts: ['Pronation', 'Opposition', 'Supination', 'Palmar flexion'],
+        ans: 2,
+        exp: 'Radioulnar supination externally rotates the radius in the transverse plane so it lies parallel to the ulna, resulting in the palm-up position (p. 16).'
+      },
+      {
+        id: 10, cat: 'radioulnar', catLabel: 'Radioulnar Joint', page: 'Ch. 2, p. 16',
+        q: 'In which anatomical plane do radioulnar pronation and supination occur?',
+        opts: ['Sagittal plane', 'Frontal plane', 'Transverse plane', 'Coronal plane'],
+        ans: 2,
+        exp: 'Both radioulnar pronation and supination occur via rotation of the radius in the transverse plane (p. 16).'
+      },
+      {
+        id: 11, cat: 'radioulnar', catLabel: 'Radioulnar Joint', page: 'Ch. 2, p. 16',
+        q: 'During radioulnar supination (palm-up forearm), what is the position of the radius relative to the ulna?',
+        opts: ['Diagonally across the ulna', 'Parallel to the ulna', 'Posterior to the humerus', 'Perpendicular to the ulna'],
+        ans: 1,
+        exp: 'During supination, the radius rotates externally so that it lies parallel to the ulna (p. 16).'
+      },
+
+      // SHOULDER GIRDLE & GLENOHUMERAL (pp. 16–17)
+      {
+        id: 12, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 16',
+        q: 'Inferior movement of the shoulder girdle in the frontal plane (such as returning to normal from a shoulder shrug) is:',
+        opts: ['Elevation', 'Depression', 'Retraction', 'Downward rotation'],
+        ans: 1,
+        exp: 'Depression is inferior movement of the shoulder girdle in the frontal plane, e.g., returning from a shoulder shrug (p. 16).'
+      },
+      {
+        id: 13, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 17',
+        q: 'Superior movement of the shoulder girdle in the frontal plane, such as shrugging the shoulders, is:',
+        opts: ['Protraction', 'Upward rotation', 'Elevation', 'Depression'],
+        ans: 2,
+        exp: 'Elevation is superior movement of the shoulder girdle in the frontal plane, such as shrugging the shoulders (p. 17).'
+      },
+      {
+        id: 14, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 17',
+        q: 'Forward movement of the shoulder girdle in the horizontal plane away from the spine (abduction of the scapula) is:',
+        opts: ['Retraction', 'Protraction', 'Elevation', 'Horizontal adduction'],
+        ans: 1,
+        exp: 'Protraction (abduction) is forward movement of the shoulder girdle in the horizontal plane away from the spine (p. 17).'
+      },
+      {
+        id: 15, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 17',
+        q: 'Backward movement of the shoulder girdle in the horizontal plane toward the spine (adduction of the scapula) is:',
+        opts: ['Protraction', 'Depression', 'Retraction', 'Horizontal abduction'],
+        ans: 2,
+        exp: 'Retraction (adduction) is backward movement of the shoulder girdle in the horizontal plane toward the spine (p. 17).'
+      },
+      {
+        id: 16, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 17',
+        q: 'During upward rotation of the scapula in the frontal plane, which direction does the inferior angle move?',
+        opts: ['Medially and downward', 'Laterally and upward', 'Anteriorly and medially', 'Posteriorly and downward'],
+        ans: 1,
+        exp: 'In upward rotation, the scapula rotates in the frontal plane with the inferior angle moving laterally and upward (p. 17).'
+      },
+      {
+        id: 17, cat: 'shoulder', catLabel: 'Shoulder Girdle', page: 'Ch. 2, p. 17',
+        q: 'During downward rotation of the scapula, the inferior angle primarily moves:',
+        opts: ['Laterally and upward', 'Medially and downward', 'Forward away from the spine', 'Straight superiorly'],
+        ans: 1,
+        exp: 'Downward rotation moves the inferior angle medially and downward in the frontal plane, primarily returning from upward rotation (p. 17).'
+      },
+      {
+        id: 18, cat: 'shoulder', catLabel: 'Shoulder Joint', page: 'Ch. 2, p. 17',
+        q: 'Movement of the humerus (or femur) in the horizontal plane away from the midline of the body is:',
+        opts: ['Horizontal adduction', 'Horizontal abduction', 'Protraction', 'Retraction'],
+        ans: 1,
+        exp: 'Horizontal abduction (also called horizontal extension or transverse abduction) moves the humerus or femur away from the midline in the horizontal plane (p. 17).'
+      },
+      {
+        id: 19, cat: 'shoulder', catLabel: 'Shoulder Joint', page: 'Ch. 2, p. 17',
+        q: 'Horizontal adduction of the glenohumeral joint is also known as:',
+        opts: [
+          'Horizontal extension or transverse abduction',
+          'Horizontal flexion or transverse adduction',
+          'Scapular retraction',
+          'Lateral flexion'
+        ],
+        ans: 1,
+        exp: 'Horizontal adduction moves the humerus toward the midline in the horizontal plane and is also known as horizontal flexion or transverse adduction (p. 17).'
+      },
+
+      // SPINE (p. 17)
+      {
+        id: 20, cat: 'spine', catLabel: 'Spine Movements', page: 'Ch. 2, p. 17',
+        q: 'Movement of the head and/or trunk in the frontal plane laterally away from the midline (abduction of the spine) is:',
+        opts: ['Reduction', 'Lateral flexion (side bending)', 'Horizontal abduction', 'Protraction'],
+        ans: 1,
+        exp: 'Lateral flexion (side bending) moves the head and/or trunk laterally away from the midline in the frontal plane (p. 17).'
+      },
+      {
+        id: 21, cat: 'spine', catLabel: 'Spine Movements', page: 'Ch. 2, p. 17',
+        q: 'The return of the spinal column in the frontal plane to the anatomic position from lateral flexion (adduction of the spine) is called:',
+        opts: ['Reduction', 'Retraction', 'Reposition', 'Depression'],
+        ans: 0,
+        exp: 'Reduction is the return of the spinal column in the frontal plane to the anatomic position from lateral flexion (adduction of the spine) (p. 17).'
+      },
+      {
+        id: 22, cat: 'spine', catLabel: 'Spine Movements', page: 'Ch. 2, p. 17',
+        q: 'In which plane do both spinal lateral flexion and spinal reduction occur?',
+        opts: ['Transverse plane', 'Sagittal plane', 'Frontal plane', 'Horizontal plane'],
+        ans: 2,
+        exp: 'Both lateral flexion (abduction of the spine) and reduction (adduction of the spine) occur in the frontal plane (p. 17).'
+      },
+
+      // WRIST & HAND (p. 18)
+      {
+        id: 23, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Extension movement of the wrist in the sagittal plane with the dorsal (posterior) side of the hand moving toward the posterior forearm is:',
+        opts: ['Palmar flexion', 'Dorsal flexion (dorsiflexion)', 'Radial deviation', 'Ulnar deviation'],
+        ans: 1,
+        exp: 'Wrist dorsal flexion (dorsiflexion) is extension in the sagittal plane moving the posterior side of the hand toward the posterior forearm (p. 18).'
+      },
+      {
+        id: 24, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Flexion movement of the wrist in the sagittal plane with the volar (anterior) side of the hand moving toward the anterior forearm is:',
+        opts: ['Dorsal flexion', 'Ulnar flexion', 'Palmar flexion', 'Opposition'],
+        ans: 2,
+        exp: 'Palmar flexion moves the volar (anterior) side of the hand toward the anterior forearm in the sagittal plane (p. 18).'
+      },
+      {
+        id: 25, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Abduction movement at the wrist in the frontal plane of the thumb side of the hand toward the lateral forearm is:',
+        opts: ['Ulnar flexion (ulnar deviation)', 'Radial flexion (radial deviation)', 'Palmar flexion', 'Opposition'],
+        ans: 1,
+        exp: 'Radial flexion (radial deviation) is wrist abduction in the frontal plane moving the thumb side toward the lateral forearm (p. 18).'
+      },
+      {
+        id: 26, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Adduction movement at the wrist in the frontal plane of the little finger side of the hand toward the medial forearm is:',
+        opts: ['Radial flexion (radial deviation)', 'Ulnar flexion (ulnar deviation)', 'Dorsal flexion', 'Reposition'],
+        ans: 1,
+        exp: 'Ulnar flexion (ulnar deviation) is wrist adduction in the frontal plane moving the little finger side toward the medial forearm (p. 18).'
+      },
+      {
+        id: 27, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Diagonal movement of the thumb across the palmar surface of the hand to make contact with the fingers is:',
+        opts: ['Reposition of the thumb', 'Radial deviation', 'Opposition of the thumb', 'Palmar flexion'],
+        ans: 2,
+        exp: 'Opposition of the thumb is the diagonal movement across the palmar surface to touch the fingers (p. 18).'
+      },
+      {
+        id: 28, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'Diagonal movement of the thumb returning to the anatomical position from opposition with the hand and/or fingers is:',
+        opts: ['Reduction', 'Reposition of the thumb', 'Retraction', 'Opposition of the thumb'],
+        ans: 1,
+        exp: 'Reposition of the thumb returns the thumb diagonally back to the anatomical position from opposition (p. 18).'
+      },
+      {
+        id: 29, cat: 'wrist', catLabel: 'Wrist & Hand', page: 'Ch. 2, p. 18',
+        q: 'According to Chapter II (p. 18), what is true about combinations of movements?',
+        opts: [
+          'Only one movement can happen at a joint at a time',
+          'Flexion or extension can occur with abduction, adduction, or rotation',
+          'Flexion can never combine with rotation',
+          'Abduction only occurs in the sagittal plane'
+        ],
+        ans: 1,
+        exp: 'Combinations of movements can occur: flexion or extension can occur together with abduction, adduction, or rotation (p. 18).'
+      },
+
+      // DIAGRAM CHALLENGES (pp. 19–20)
+      {
+        id: 30, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, pp. 18–19',
+        diagram: 'wristPalmar',
+        q: 'Look at the wrist movement diagram (from p. 19). Which movement is illustrated as the volar hand moves toward the anterior forearm?',
+        opts: ['Dorsiflexion', 'Palmar flexion', 'Wrist radial deviation', 'Wrist ulnar deviation'],
+        ans: 1,
+        exp: 'Moving the volar/anterior side of the hand toward the anterior forearm is Palmar flexion (pp. 18–19).'
+      },
+      {
+        id: 31, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, pp. 16 & 19',
+        diagram: 'anklePlantar',
+        q: 'Identify the ankle movement shown in this diagram (p. 19), where the toes move away from the body:',
+        opts: ['Dorsiflexion', 'Inversion', 'Plantar flexion', 'Eversion'],
+        ans: 2,
+        exp: 'Pointing the foot and toes away from the body in the sagittal plane is Plantar flexion (pp. 16, 19).'
+      },
+      {
+        id: 32, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, pp. 18 & 20',
+        diagram: 'wristRadial',
+        q: 'Identify the wrist movement shown in this diagram (p. 20), where the thumb side tilts toward the lateral forearm:',
+        opts: ['Wrist ulnar deviation', 'Wrist radial deviation', 'Palmar flexion', 'Forearm supination'],
+        ans: 1,
+        exp: 'Tilting the thumb side of the hand toward the lateral forearm in the frontal plane is Wrist radial deviation (pp. 18, 20).'
+      },
+      {
+        id: 33, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, pp. 17 & 20',
+        diagram: 'shoulderProtraction',
+        q: 'Identify this shoulder girdle movement shown on page 20, moving forward away from the spine:',
+        opts: ['Retraction', 'Elevation', 'Protraction', 'Depression'],
+        ans: 2,
+        exp: 'Forward movement of the shoulder girdle away from the spine is Protraction (pp. 17, 20).'
+      },
+      {
+        id: 34, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, pp. 16 & 20',
+        diagram: 'footInversion',
+        q: 'Identify this foot movement shown on page 20, where the sole turns inward:',
+        opts: ['Eversion', 'Inversion', 'Dorsiflexion', 'Plantar flexion'],
+        ans: 1,
+        exp: 'Turning the sole of the foot inward (weight on the outer edge) is Inversion (pp. 16, 20).'
+      },
+      {
+        id: 35, cat: 'diagram', catLabel: 'Diagram Challenge', page: 'Ch. 2, p. 19',
+        q: 'On page 19, which three sagittal-plane movements are illustrated for the neck?',
+        opts: [
+          'Flexion, Extension, and Hyperextension',
+          'Protraction, Retraction, and Elevation',
+          'Inversion, Eversion, and Supination',
+          'Pronation, Supination, and Opposition'
+        ],
+        ans: 0,
+        exp: 'Page 19 illustrates neck Flexion, Extension, and Hyperextension (p. 19).'
+      }
+    ];
+
+    // ==================== BOARD TILES (24 TILES, 6x4 SNAKE) ====================
+    const ZONE_COLORS = {
+      start:      { bg: '#0f766e', border: '#2dd4bf', text: '#ccfbf1', label: 'START' },
+      ankle:      { bg: '#115e59', border: '#2dd4bf', text: '#99f6e4', label: 'Ankle' },
+      radioulnar: { bg: '#075985', border: '#38bdf8', text: '#bae6fd', label: 'Forearm' },
+      shoulder:   { bg: '#3730a3', border: '#818cf8', text: '#c7d2fe', label: 'Shoulder' },
+      spine:      { bg: '#065f46', border: '#34d399', text: '#a7f3d0', label: 'Spine' },
+      wrist:      { bg: '#92400e', border: '#fbbf24', text: '#fde68a', label: 'Wrist' },
+      diagram:    { bg: '#701a75', border: '#e879f9', text: '#f5d0fe', label: 'Diagram' },
+      finish:     { bg: '#b45309', border: '#fcd34d', text: '#fef3c7', label: 'FINISH' }
+    };
+
+    const BOARD_TILES = [
+      { idx: 0,  cat: 'start',      title: 'START',    special: null },
+      { idx: 1,  cat: 'ankle',      title: 'Ankle',    special: null },
+      { idx: 2,  cat: 'radioulnar', title: 'Forearm',  special: null },
+      { idx: 3,  cat: 'shoulder',   title: 'Shoulder', special: 'double' },
+      { idx: 4,  cat: 'diagram',    title: 'Diagram',  special: null },
+      { idx: 5,  cat: 'spine',      title: 'Spine',    special: null },
+      { idx: 6,  cat: 'wrist',      title: 'Wrist',    special: 'boost' },
+      { idx: 7,  cat: 'ankle',      title: 'Ankle',    special: null },
+      { idx: 8,  cat: 'shoulder',   title: 'Shoulder', special: null },
+      { idx: 9,  cat: 'diagram',    title: 'Diagram',  special: 'double' },
+      { idx: 10, cat: 'radioulnar', title: 'Forearm',  special: null },
+      { idx: 11, cat: 'wrist',      title: 'Wrist',    special: null },
+      { idx: 12, cat: 'spine',      title: 'Spine',    special: 'boost' },
+      { idx: 13, cat: 'ankle',      title: 'Ankle',    special: null },
+      { idx: 14, cat: 'shoulder',   title: 'Shoulder', special: null },
+      { idx: 15, cat: 'diagram',    title: 'Diagram',  special: null },
+      { idx: 16, cat: 'wrist',      title: 'Wrist',    special: 'double' },
+      { idx: 17, cat: 'radioulnar', title: 'Forearm',  special: null },
+      { idx: 18, cat: 'ankle',      title: 'Ankle',    special: 'boost' },
+      { idx: 19, cat: 'spine',      title: 'Spine',    special: null },
+      { idx: 20, cat: 'shoulder',   title: 'Shoulder', special: null },
+      { idx: 21, cat: 'diagram',    title: 'Diagram',  special: 'double' },
+      { idx: 22, cat: 'wrist',      title: 'Wrist',    special: null },
+      { idx: 23, cat: 'finish',     title: 'FINISH',   special: 'finish' }
+    ];
+
+    const ICON_CHOICES = ['🦴', '💪', '🦵', '🏃', '🧠', '⚡'];
+    const COLOR_CHOICES = ['#2dd4bf', '#38bdf8', '#f472b6', '#fbbf24', '#a78bfa', '#fb7185'];
+
+    // ==================== GAME STATE ====================
+    let state = {
+      teams: [
+        { id: 't1', name: 'Team Flexors',   icon: '🦴', color: '#2dd4bf', pos: 0, score: 0, streak: 0, correct: 0, total: 0 },
+        { id: 't2', name: 'Team Extensors', icon: '💪', color: '#38bdf8', pos: 0, score: 0, streak: 0, correct: 0, total: 0 }
+      ],
+      durationMins: 10,
+      remainingSecs: 600,
+      timerId: null,
+      paused: false,
+      inGame: false,
+      rolling: false,
+      turnIdx: 0,
+      questionsAnswered: 0,
+      usedQuestionIds: [],
+      activeQuestion: null,
+      activeTile: null,
+      pickerIcon: '🦵',
+      pickerColor: '#f472b6'
+    };
+
+    // ==================== DOM REFS ====================
+    const $ = (id) => document.getElementById(id);
+    const canvas = $('boardCanvas');
+    const ctx2d = canvas.getContext('2d');
+
+    function showToast(msg) {
+      $('toastMsg').textContent = msg;
+      $('toast').classList.remove('opacity-0');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => $('toast').classList.add('opacity-0'), 2400);
+    }
+
+    function applyI18n() {
+      const dict = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      $('btnLang').textContent = currentLang === 'en' ? 'عربي' : 'EN';
+    }
+
+    // ==================== LOBBY RENDERING ====================
+    function renderLobbyTeams() {
+      const box = $('teamListContainer');
+      box.innerHTML = '';
+      state.teams.forEach((t, i) => {
+        const card = document.createElement('div');
+        card.className = 'rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5 flex items-center justify-between gap-2';
+        card.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0 flex-1">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center text-xl shrink-0 border-2" style="background:${t.color}22; border-color:${t.color};">
+              ${t.icon}
+            </div>
+            <input type="text" value="${t.name.replace(/"/g, '&quot;')}" maxlength="24" data-team-id="${t.id}"
+              class="team-name-input bg-transparent border-b border-transparent focus:border-teal-400 focus:outline-none text-sm font-bold text-white w-full truncate py-0.5" />
+          </div>
+          ${state.teams.length > 2 ? `<button type="button" data-remove-id="${t.id}" class="remove-team-btn w-7 h-7 rounded-lg bg-slate-800 hover:bg-rose-500/20 text-slate-400 hover:text-rose-300 text-xs flex items-center justify-center shrink-0">✕</button>` : ''}
+        `;
+        box.appendChild(card);
+      });
+
+      box.querySelectorAll('.team-name-input').forEach(inp => {
+        inp.addEventListener('input', (e) => {
+          const team = state.teams.find(x => x.id === e.target.dataset.teamId);
+          if (team) team.name = e.target.value.trim() || 'Team';
+        });
+      });
+
+      box.querySelectorAll('.remove-team-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = e.currentTarget.dataset.removeId;
+          state.teams = state.teams.filter(x => x.id !== id);
+          renderLobbyTeams();
+        });
+      });
+
+      $('btnCreateTeam').disabled = state.teams.length >= 4;
+      $('btnCreateTeam').classList.toggle('opacity-40', state.teams.length >= 4);
+    }
+
+    function openCreateTeamModal() {
+      if (state.teams.length >= 4) {
+        showToast('Maximum 4 teams reached!');
+        return;
+      }
+      $('newTeamName').value = `Team ${['Supinators', 'Pronators', 'Abductors', 'Adductors'][state.teams.length % 4]}`;
+      const usedIcons = state.teams.map(t => t.icon);
+      const usedColors = state.teams.map(t => t.color);
+      state.pickerIcon = ICON_CHOICES.find(ic => !usedIcons.includes(ic)) || ICON_CHOICES[0];
+      state.pickerColor = COLOR_CHOICES.find(cl => !usedColors.includes(cl)) || COLOR_CHOICES[0];
+      renderPickers();
+      $('createTeamModal').classList.remove('hidden');
+      $('newTeamName').focus();
+    }
+
+    function renderPickers() {
+      const ip = $('iconPicker');
+      ip.innerHTML = '';
+      ICON_CHOICES.forEach(ic => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `h-10 rounded-xl text-lg flex items-center justify-center border transition ${state.pickerIcon === ic ? 'border-teal-400 bg-teal-500/20 scale-105' : 'border-slate-700 bg-slate-800/80 hover:border-slate-500'}`;
+        b.textContent = ic;
+        b.addEventListener('click', () => { state.pickerIcon = ic; renderPickers(); });
+        ip.appendChild(b);
+      });
+
+      const cp = $('colorPicker');
+      cp.innerHTML = '';
+      COLOR_CHOICES.forEach(cl => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `h-10 rounded-xl flex items-center justify-center border-2 transition ${state.pickerColor === cl ? 'border-white scale-105' : 'border-transparent'}`;
+        b.style.background = cl;
+        b.addEventListener('click', () => { state.pickerColor = cl; renderPickers(); });
+        cp.appendChild(b);
+      });
+    }
+
+    // ==================== BOARD CANVAS RENDERING ====================
+    function getTileRect(idx, W, H) {
+      const cols = 6, rows = 4;
+      const padX = Math.max(14, W * 0.03);
+      const padY = Math.max(14, H * 0.04);
+      const gap = Math.max(8, Math.min(W, H) * 0.018);
+      const tileW = (W - padX * 2 - gap * (cols - 1)) / cols;
+      const tileH = (H - padY * 2 - gap * (rows - 1)) / rows;
+
+      const rowFromBottom = Math.floor(idx / cols);
+      const row = (rows - 1) - rowFromBottom;
+      const colInRow = idx % cols;
+      const col = (rowFromBottom % 2 === 0) ? colInRow : (cols - 1 - colInRow);
+
+      return {
+        x: padX + col * (tileW + gap),
+        y: padY + row * (tileH + gap),
+        w: tileW,
+        h: tileH,
+        cx: padX + col * (tileW + gap) + tileW / 2,
+        cy: padY + row * (tileH + gap) + tileH / 2
+      };
+    }
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function resizeAndDrawBoard() {
+      const container = $('boardContainer');
+      if (!container || container.clientWidth === 0) return;
+      const dpr = window.devicePixelRatio || 1;
+      const W = container.clientWidth;
+      const H = container.clientHeight;
+      canvas.width = Math.floor(W * dpr);
+      canvas.height = Math.floor(H * dpr);
+      ctx2d.setTransform(dpr, 0, 0, dpr, 0, 0);
+      drawBoard(W, H);
+    }
+
+    function drawBoard(W, H) {
+      ctx2d.clearRect(0, 0, W, H);
+
+      // Subtle grid background
+      ctx2d.fillStyle = '#070d19';
+      ctx2d.fillRect(0, 0, W, H);
+
+      // Connector path between tiles
+      ctx2d.save();
+      ctx2d.strokeStyle = 'rgba(45, 212, 191, 0.22)';
+      ctx2d.lineWidth = Math.max(4, Math.min(W, H) * 0.012);
+      ctx2d.lineCap = 'round';
+      ctx2d.lineJoin = 'round';
+      ctx2d.beginPath();
+      BOARD_TILES.forEach((tile, i) => {
+        const r = getTileRect(i, W, H);
+        if (i === 0) ctx2d.moveTo(r.cx, r.cy);
+        else ctx2d.lineTo(r.cx, r.cy);
+      });
+      ctx2d.stroke();
+      ctx2d.restore();
+
+      const activeTeam = state.teams[state.turnIdx];
+
+      // Draw each tile
+      BOARD_TILES.forEach((tile, i) => {
+        const r = getTileRect(i, W, H);
+        const theme = ZONE_COLORS[tile.cat];
+        const isCurrentTeamTile = activeTeam && activeTeam.pos === i;
+
+        ctx2d.save();
+        roundRect(ctx2d, r.x, r.y, r.w, r.h, Math.min(12, r.w * 0.14));
+        ctx2d.fillStyle = theme.bg;
+        ctx2d.fill();
+        ctx2d.lineWidth = isCurrentTeamTile ? 3 : 1.5;
+        ctx2d.strokeStyle = isCurrentTeamTile ? '#ffffff' : theme.border;
+        ctx2d.stroke();
+
+        // Tile Number (top-left)
+        const numSize = Math.max(9, Math.min(12, r.w * 0.14));
+        ctx2d.fillStyle = 'rgba(255,255,255,0.65)';
+        ctx2d.font = `700 ${numSize}px Inter, sans-serif`;
+        ctx2d.textAlign = 'left';
+        ctx2d.textBaseline = 'top';
+        ctx2d.fillText(String(i + 1), r.x + 6, r.y + 5);
+
+        // Special Badge (top-right)
+        if (tile.special === 'double' || tile.special === 'boost' || tile.special === 'finish') {
+          ctx2d.textAlign = 'right';
+          ctx2d.font = `800 ${numSize}px Inter, sans-serif`;
+          ctx2d.fillStyle = tile.special === 'double' ? '#fde047' : tile.special === 'boost' ? '#5eead4' : '#fef08a';
+          const tag = tile.special === 'double' ? '2×' : tile.special === 'boost' ? '⚡+2' : '🏁';
+          ctx2d.fillText(tag, r.x + r.w - 6, r.y + 5);
+        }
+
+        // Tile Label (bottom-center)
+        const lblSize = Math.max(9, Math.min(13, r.w * 0.15));
+        ctx2d.fillStyle = theme.text;
+        ctx2d.font = `700 ${lblSize}px Inter, sans-serif`;
+        ctx2d.textAlign = 'center';
+        ctx2d.textBaseline = 'bottom';
+        ctx2d.fillText(tile.title, r.cx, r.y + r.h - 5);
+        ctx2d.restore();
+      });
+
+      // Draw Team Tokens grouped by tile
+      const byTile = {};
+      state.teams.forEach((t, idx) => {
+        if (!byTile[t.pos]) byTile[t.pos] = [];
+        byTile[t.pos].push({ team: t, isTurn: idx === state.turnIdx });
+      });
+
+      Object.entries(byTile).forEach(([posStr, list]) => {
+        const r = getTileRect(Number(posStr), W, H);
+        const tokenR = Math.max(10, Math.min(17, Math.min(r.w, r.h) * 0.24));
+        list.forEach((item, k) => {
+          const offsetAngle = (k / list.length) * Math.PI * 2;
+          const spread = list.length > 1 ? tokenR * 0.72 : 0;
+          const tx = r.cx + Math.cos(offsetAngle) * spread;
+          const ty = r.cy - 2 + Math.sin(offsetAngle) * spread * 0.6;
+
+          ctx2d.save();
+          ctx2d.beginPath();
+          ctx2d.arc(tx, ty, tokenR, 0, Math.PI * 2);
+          ctx2d.fillStyle = item.team.color;
+          ctx2d.fill();
+          ctx2d.lineWidth = item.isTurn ? 3 : 2;
+          ctx2d.strokeStyle = item.isTurn ? '#ffffff' : '#0f172a';
+          ctx2d.stroke();
+
+          ctx2d.font = `${Math.floor(tokenR * 1.15)}px sans-serif`;
+          ctx2d.textAlign = 'center';
+          ctx2d.textBaseline = 'middle';
+          ctx2d.fillText(item.team.icon, tx, ty + 1);
+          ctx2d.restore();
+        });
+      });
+    }
+
+    // ==================== GAMEPLAY LOGIC ====================
+    function formatTime(secs) {
+      const m = Math.floor(Math.max(0, secs) / 60);
+      const s = Math.max(0, secs) % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function renderHUD() {
+      const team = state.teams[state.turnIdx];
+      if (team) {
+        $('turnIcon').textContent = team.icon;
+        $('turnTeamName').textContent = team.name;
+        $('turnBadge').style.borderColor = team.color;
+      }
+      $('hudQCount').textContent = String(state.questionsAnswered);
+      $('timerDisplay').textContent = formatTime(state.remainingSecs);
+      $('timerBox').classList.toggle('border-rose-500', state.remainingSecs <= 30);
+      $('timerDisplay').classList.toggle('text-rose-400', state.remainingSecs <= 30);
+      $('timerDisplay').classList.toggle('text-teal-300', state.remainingSecs > 30);
+
+      // Leaderboard sorted by score then pos
+      const sorted = [...state.teams].sort((a, b) => b.score - a.score || b.pos - a.pos);
+      const lb = $('leaderboardList');
+      lb.innerHTML = '';
+      sorted.forEach((t, rank) => {
+        const isTurn = state.teams[state.turnIdx] && state.teams[state.turnIdx].id === t.id;
+        const acc = t.total > 0 ? Math.round((t.correct / t.total) * 100) : 0;
+        const row = document.createElement('div');
+        row.className = `rounded-2xl p-3 border transition flex items-center justify-between gap-2 ${isTurn ? 'bg-slate-800/90 border-teal-400/70 shadow-lg' : 'bg-slate-900/70 border-slate-800'}`;
+        row.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0 border-2" style="background:${t.color}22; border-color:${t.color};">
+              ${t.icon}
+            </div>
+            <div class="min-w-0">
+              <div class="text-sm font-extrabold text-white truncate flex items-center gap-1.5">
+                <span>${rank === 0 ? '👑 ' : ''}${t.name}</span>
+              </div>
+              <div class="text-[11px] text-slate-400">
+                Tile ${t.pos + 1}/24 • ${acc}% acc ${t.streak >= 2 ? `• 🔥${t.streak}` : ''}
+              </div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="text-base font-black text-teal-300">${t.score}</div>
+            <div class="text-[10px] uppercase text-slate-400 font-bold">pts</div>
+          </div>
+        `;
+        lb.appendChild(row);
+      });
+    }
+
+    function startTimer() {
+      clearInterval(state.timerId);
+      state.timerId = setInterval(() => {
+        if (state.paused || !state.inGame) return;
+        state.remainingSecs--;
+        $('timerDisplay').textContent = formatTime(state.remainingSecs);
+        if (state.remainingSecs <= 30) {
+          $('timerBox').classList.add('border-rose-500');
+          $('timerDisplay').classList.remove('text-teal-300');
+          $('timerDisplay').classList.add('text-rose-400');
+        }
+        if (state.remainingSecs <= 0) {
+          endGame('Time is up! Final Duration Reached');
+        }
+      }, 1000);
+    }
+
+    function startGame() {
+      if (state.teams.length < 2) {
+        showToast('Please have at least 2 teams.');
+        return;
+      }
+      state.teams.forEach(t => {
+        t.pos = 0; t.score = 0; t.streak = 0; t.correct = 0; t.total = 0;
+      });
+      state.remainingSecs = state.durationMins * 60;
+      state.paused = false;
+      state.inGame = true;
+      state.rolling = false;
+      state.turnIdx = 0;
+      state.questionsAnswered = 0;
+      state.usedQuestionIds = [];
+
+      $('viewLobby').classList.add('hidden');
+      $('viewVictory').classList.add('hidden');
+      $('viewGame').classList.remove('hidden');
+      $('pauseOverlay').classList.add('hidden');
+      $('btnRollDice').disabled = false;
+      $('diceFace').textContent = '🎲';
+      $('actionStatus').textContent = `${state.teams[0].name}'s turn!`;
+      $('actionHint').textContent = 'Click Roll Dice (or press Space) to advance.';
+
+      renderHUD();
+      resizeAndDrawBoard();
+      startTimer();
+    }
+
+    function pickQuestionForCategory(cat) {
+      let pool = QUESTIONS.filter(q => q.cat === cat && !state.usedQuestionIds.includes(q.id));
+      if (pool.length === 0) pool = QUESTIONS.filter(q => !state.usedQuestionIds.includes(q.id));
+      if (pool.length === 0) {
+        state.usedQuestionIds = [];
+        pool = QUESTIONS.filter(q => q.cat === cat);
+        if (pool.length === 0) pool = QUESTIONS;
+      }
+      const chosen = pool[Math.floor(Math.random() * pool.length)];
+      state.usedQuestionIds.push(chosen.id);
+      return chosen;
+    }
+
+    function rollDice() {
+      if (!state.inGame || state.paused || state.rolling) return;
+      state.rolling = true;
+      $('btnRollDice').disabled = true;
+      $('diceFace').classList.add('dice-rolling');
+      SoundFX.dice();
+
+      const faces = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
+      let ticks = 0;
+      const rollAnim = setInterval(() => {
+        $('diceFace').textContent = faces[Math.floor(Math.random() * 6)];
+        ticks++;
+        if (ticks >= 8) {
+          clearInterval(rollAnim);
+          const rolled = Math.floor(Math.random() * 6) + 1;
+          $('diceFace').classList.remove('dice-rolling');
+          $('diceFace').textContent = faces[rolled - 1];
+          const team = state.teams[state.turnIdx];
+          $('actionStatus').textContent = `${team.name} rolled a ${rolled}!`;
+          animateMove(team, rolled);
+        }
+      }, 65);
+    }
+
+    function animateMove(team, steps) {
+      let remaining = steps;
+      const stepInterval = setInterval(() => {
+        if (team.pos < BOARD_TILES.length - 1) {
+          team.pos++;
+          SoundFX.hop();
+          resizeAndDrawBoard();
+          renderHUD();
+        }
+        remaining--;
+        if (remaining <= 0 || team.pos >= BOARD_TILES.length - 1) {
+          clearInterval(stepInterval);
+          const landedTile = BOARD_TILES[team.pos];
+          if (landedTile.cat === 'finish') {
+            team.score += 150;
+            renderHUD();
+            endGame(`${team.name} reached the Finish Tile (+150 Bonus)!`);
+          } else {
+            openQuestionModal(team, landedTile);
+          }
+        }
+      }, 220);
+    }
+
+    function openQuestionModal(team, tile) {
+      const qCat = tile.cat === 'start' ? 'ankle' : tile.cat;
+      const qObj = pickQuestionForCategory(qCat);
+      state.activeQuestion = qObj;
+      state.activeTile = tile;
+
+      const pts = tile.special === 'double' ? 200 : 100;
+      $('qCategoryBadge').textContent = qObj.catLabel;
+      $('qPageRef').textContent = qObj.page;
+      $('qPointsBadge').textContent = tile.special === 'double' ? '+200 pts (2× Bonus!)' : tile.special === 'boost' ? '+100 pts + ⚡2 Spaces' : '+100 pts';
+      $('qTeamPill').textContent = `${team.icon} ${team.name}`;
+      $('qText').textContent = qObj.q;
+
+      if (qObj.diagram && DIAGRAMS[qObj.diagram]) {
+        $('qDiagramBox').innerHTML = DIAGRAMS[qObj.diagram];
+        $('qDiagramBox').classList.remove('hidden');
+      } else {
+        $('qDiagramBox').classList.add('hidden');
+        $('qDiagramBox').innerHTML = '';
+      }
+
+      $('qFeedback').classList.add('hidden');
+      const optBox = $('qOptions');
+      optBox.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      qObj.opts.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn w-full text-left px-4 py-3.5 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-sm text-slate-100 font-medium flex items-center gap-3';
+        btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-600 text-xs font-extrabold text-teal-300 flex items-center justify-center shrink-0">${letters[i]}</span><span>${optText}</span>`;
+        btn.addEventListener('click', () => handleAnswer(i, btn));
+        optBox.appendChild(btn);
+      });
+
+      $('questionModal').classList.remove('hidden');
+    }
+
+    function handleAnswer(selectedIdx, clickedBtn) {
+      const qObj = state.activeQuestion;
+      const tile = state.activeTile;
+      const team = state.teams[state.turnIdx];
+      if (!qObj || !team) return;
+
+      const buttons = $('qOptions').querySelectorAll('button');
+      buttons.forEach(b => b.disabled = true);
+
+      state.questionsAnswered++;
+      team.total++;
+
+      const isCorrect = selectedIdx === qObj.ans;
+      const fb = $('qFeedback');
+      fb.classList.remove('hidden', 'bg-emerald-500/15', 'border-emerald-400/40', 'bg-rose-500/15', 'border-rose-400/40');
+
+      if (isCorrect) {
+        SoundFX.correct();
+        team.correct++;
+        team.streak++;
+        const basePts = tile.special === 'double' ? 200 : 100;
+        const streakBonus = team.streak >= 2 ? 25 * (team.streak - 1) : 0;
+        const gained = basePts + streakBonus;
+        team.score += gained;
+
+        let boostText = '';
+        if (tile.special === 'boost') {
+          team.pos = Math.min(BOARD_TILES.length - 1, team.pos + 2);
+          boostText = ' ⚡ Speed Boost: +2 bonus spaces!';
+        }
+
+        clickedBtn.classList.remove('border-slate-700', 'bg-slate-900/90');
+        clickedBtn.classList.add('border-emerald-400', 'bg-emerald-500/20', 'text-emerald-100');
+        fb.classList.add('bg-emerald-500/15', 'border-emerald-400/40');
+        $('qFeedbackTitle').className = 'font-extrabold text-sm mb-1 text-emerald-300';
+        $('qFeedbackTitle').textContent = `✅ Correct! +${gained} points${streakBonus > 0 ? ` (incl. 🔥+${streakBonus} streak)` : ''}${boostText}`;
+      } else {
+        SoundFX.wrong();
+        team.streak = 0;
+        clickedBtn.classList.remove('border-slate-700', 'bg-slate-900/90');
+        clickedBtn.classList.add('border-rose-400', 'bg-rose-500/20', 'text-rose-100');
+        buttons[qObj.ans].classList.remove('border-slate-700', 'bg-slate-900/90');
+        buttons[qObj.ans].classList.add('border-emerald-400', 'bg-emerald-500/20', 'text-emerald-100');
+
+        fb.classList.add('bg-rose-500/15', 'border-rose-400/40');
+        $('qFeedbackTitle').className = 'font-extrabold text-sm mb-1 text-rose-300';
+        $('qFeedbackTitle').textContent = '❌ Not quite! +0 points';
+      }
+
+      $('qFeedbackDesc').textContent = qObj.exp;
+      renderHUD();
+      resizeAndDrawBoard();
+    }
+
+    function continueAfterQuestion() {
+      $('questionModal').classList.add('hidden');
+      const currTeam = state.teams[state.turnIdx];
+      if (currTeam && currTeam.pos >= BOARD_TILES.length - 1) {
+        currTeam.score += 150;
+        endGame(`${currTeam.name} reached the Finish Tile (+150 Bonus)!`);
+        return;
+      }
+
+      state.turnIdx = (state.turnIdx + 1) % state.teams.length;
+      state.rolling = false;
+      $('btnRollDice').disabled = false;
+      const nextTeam = state.teams[state.turnIdx];
+      $('actionStatus').textContent = `${nextTeam.name}'s turn!`;
+      $('actionHint').textContent = 'Click Roll Dice (or press Space) to move.';
+      renderHUD();
+      resizeAndDrawBoard();
+    }
+
+    function endGame(reason) {
+      state.inGame = false;
+      state.rolling = false;
+      clearInterval(state.timerId);
+      $('questionModal').classList.add('hidden');
+      $('viewGame').classList.add('hidden');
+      $('viewVictory').classList.remove('hidden');
+
+      const sorted = [...state.teams].sort((a, b) => b.score - a.score || b.pos - a.pos);
+      const winner = sorted[0];
+      const isTie = sorted.length > 1 && sorted[0].score === sorted[1].score;
+
+      $('victoryReason').textContent = reason;
+      $('winnerEmoji').textContent = isTie ? '🤝' : winner.icon;
+      $('winnerTitle').textContent = isTie ? `It's a Tie at ${winner.score} pts!` : `${winner.name} Wins!`;
+      $('winnerSubtitle').textContent = `Total Questions Answered: ${state.questionsAnswered} • Time Left: ${formatTime(state.remainingSecs)}`;
+
+      const fs = $('finalStandings');
+      fs.innerHTML = '';
+      const medals = ['🥇', '🥈', '🥉', '🏅'];
+      sorted.forEach((t, i) => {
+        const acc = t.total > 0 ? Math.round((t.correct / t.total) * 100) : 0;
+        const card = document.createElement('div');
+        card.className = `rounded-2xl p-4 border flex items-center justify-between ${i === 0 ? 'bg-amber-500/15 border-amber-400/50' : 'bg-slate-900/80 border-slate-800'}`;
+        card.innerHTML = `
+          <div class="flex items-center gap-3">
+            <span class="text-2xl">${medals[i] || '🏅'}</span>
+            <div>
+              <div class="font-extrabold text-white text-sm">${t.icon} ${t.name}</div>
+              <div class="text-xs text-slate-400">Tile ${t.pos + 1}/24 • ${t.correct}/${t.total} correct (${acc}%)</div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-xl font-black text-teal-300">${t.score}</div>
+            <div class="text-[10px] uppercase text-slate-400 font-bold">pts</div>
+          </div>
+        `;
+        fs.appendChild(card);
+      });
+
+      SoundFX.win();
+      if (typeof confetti === 'function') {
+        confetti({ particleCount: 95, spread: 75, origin: { y: 0.6 } });
+      }
+    }
+
+    // ==================== EVENT LISTENERS ====================
+    $('btnLang').addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      applyI18n();
+    });
+
+    $('btnMute').addEventListener('click', () => {
+      const m = SoundFX.toggle();
+      $('btnMute').textContent = m ? '🔇' : '🔊';
+    });
+
+    $('btnInfo').addEventListener('click', () => $('infoModal').classList.remove('hidden'));
+    $('btnCloseInfo').addEventListener('click', () => $('infoModal').classList.add('hidden'));
+    $('btnOkInfo').addEventListener('click', () => $('infoModal').classList.add('hidden'));
+
+    $('btnCreateTeam').addEventListener('click', openCreateTeamModal);
+    $('btnAddMidGameTeam').addEventListener('click', openCreateTeamModal);
+    $('btnCloseCreateTeam').addEventListener('click', () => $('createTeamModal').classList.add('hidden'));
+    $('btnCancelCreateTeam').addEventListener('click', () => $('createTeamModal').classList.add('hidden'));
+
+    $('createTeamForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (state.teams.length >= 4) return;
+      const name = $('newTeamName').value.trim() || `Team ${state.teams.length + 1}`;
+      state.teams.push({
+        id: 't_' + Date.now(),
+        name,
+        icon: state.pickerIcon,
+        color: state.pickerColor,
+        pos: 0, score: 0, streak: 0, correct: 0, total: 0
+      });
+      $('createTeamModal').classList.add('hidden');
+      renderLobbyTeams();
+      if (state.inGame) {
+        renderHUD();
+        resizeAndDrawBoard();
+      }
+      showToast(`${name} added!`);
+    });
+
+    document.querySelectorAll('.dur-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.durationMins = Number(btn.dataset.mins);
+        document.querySelectorAll('.dur-btn').forEach(b => {
+          const active = Number(b.dataset.mins) === state.durationMins;
+          b.className = active
+            ? 'dur-btn py-2 rounded-xl border-2 border-teal-400 bg-teal-500/20 text-xs font-extrabold text-teal-200 transition'
+            : 'dur-btn py-2 rounded-xl border border-slate-700 bg-slate-800/80 text-xs font-bold text-slate-300 hover:border-teal-400 transition';
+        });
+      });
+    });
+
+    $('btnStartGame').addEventListener('click', startGame);
+    $('btnRollDice').addEventListener('click', rollDice);
+    $('btnNextTurn').addEventListener('click', continueAfterQuestion);
+
+    $('btnPause').addEventListener('click', () => {
+      state.paused = !state.paused;
+      $('pauseOverlay').classList.toggle('hidden', !state.paused);
+      $('btnRollDice').disabled = state.paused || state.rolling;
+    });
+    $('btnResumeOverlay').addEventListener('click', () => {
+      state.paused = false;
+      $('pauseOverlay').classList.add('hidden');
+      $('btnRollDice').disabled = state.rolling;
+    });
+
+    $('btnEndEarly').addEventListener('click', () => endGame('Match Finished by Host'));
+    $('btnPlayAgain').addEventListener('click', startGame);
+    $('btnBackLobby').addEventListener('click', () => {
+      $('viewVictory').classList.add('hidden');
+      $('viewLobby').classList.remove('hidden');
+      renderLobbyTeams();
+    });
+
+    // Keyboard shortcuts (Space to roll, 1-4 for options, Enter to continue)
+    window.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT') return;
+      if (!$('questionModal').classList.contains('hidden')) {
+        if (!$('qFeedback').classList.contains('hidden') && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          continueAfterQuestion();
+        } else if (['1', '2', '3', '4'].includes(e.key) && $('qFeedback').classList.contains('hidden')) {
+          const btns = $('qOptions').querySelectorAll('button');
+          const idx = Number(e.key) - 1;
+          if (btns[idx] && !btns[idx].disabled) btns[idx].click();
+        }
+      } else if (state.inGame && !state.paused && e.code === 'Space') {
+        e.preventDefault();
+        rollDice();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (state.inGame) resizeAndDrawBoard();
+    });
+
+    window.onload = () => {
+      renderLobbyTeams();
+      applyI18n();
+    };
+  </script>
+</body>
+</html>
